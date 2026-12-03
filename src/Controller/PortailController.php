@@ -15,17 +15,24 @@ final class PortailController extends AbstractController
             'controller_name' => 'PortailController',
         ]);
     }
-    #[Route('/cv', name: 'app_CV')]
+    #[Route('/portail/cv', name: 'app_CV')]
     public function cv(): Response
     {
         return $this->render('portail/cv.html.twig', [
             'controller_name' => 'PortailController',
         ]);
     }
-    #[Route('/portfolio', name: 'app_portfolio')]
+    #[Route('/portail/portfolio', name: 'app_portfolio')]
     public function portfolio(): Response
     {
         return $this->render('portail/portfolio.html.twig', [
+            'controller_name' => 'PortailController',
+        ]);
+    }
+    #[Route('/portail/loisirs', name: 'app_loisirs')]
+    public function loisirs(): Response
+    {
+        return $this->render('portail/loisirs.html.twig', [
             'controller_name' => 'PortailController',
         ]);
     }
