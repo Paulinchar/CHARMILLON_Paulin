@@ -8,7 +8,7 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class PortailController extends AbstractController
 {
-    #[Route('/portail', name: 'app_portail')]
+    #[Route('/portail/accueil', name: 'app_portail')]
     public function index(): Response
     {
         return $this->render('portail/accueil.html.twig', [
