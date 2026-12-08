@@ -11,7 +11,7 @@ final class PortailController extends AbstractController
     #[Route('/portail', name: 'app_portail')]
     public function index(): Response
     {
-        return $this->render('portail/index.html.twig', [
+        return $this->render('portail/accueil.html.twig', [
             'controller_name' => 'PortailController',
         ]);
     }
