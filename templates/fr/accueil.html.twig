@@ -1,111 +1,69 @@
 {% extends 'base.html.twig' %}
-
-{% block title %}Accueil | Paulin Charmillon{% endblock %}
-
+ 
+{% block title %}{% trans %}Accueil{% endtrans %} | Paulin Charmillon{% endblock %}
+ 
 {% block body %}
-
 <div class="home-container">
-
     <aside class="home-sidebar">
         <div class="home-avatar">PC</div>
-
         <h2>PAULIN<br>CHARMILLON</h2>
-        <p>Étudiant en BUT Réseaux et Télécommunications</p>
-
+        <p>{% trans %}Étudiant de première année du BUT Réseaux et Télécommunications{% endtrans %}</p>
         <hr>
-
-        <h3>PROFIL</h3>
-        <p>Sérieux, attentif, ouvert et curieux.</p>
-
-        <h3>FORMATION</h3>
-        <p>2026 — Aujourd'hui</p>
-        <strong>IUT de Roanne</strong>
-        <p>BUT Réseaux et Télécommunications</p>
-
-        <h3>DOMAINES</h3>
+        <h3>{% trans %}PROFIL{% endtrans %}</h3>
+        <p>{% trans %}Sérieux, attentif, ouvert et curieux.{% endtrans %}</p>
+        <h3>{% trans %}FORMATION{% endtrans %}</h3>
+        <p>{% trans %}2026 — Aujourd'hui{% endtrans %}</p>
+        <strong>{% trans %}IUT de Roanne{% endtrans %}</strong>
+        <p>{% trans %}BUT Réseaux et Télécommunications{% endtrans %}</p>
+        <h3>{% trans %}DOMAINES{% endtrans %}</h3>
         <ul>
-            <li>Réseaux informatiques</li>
-            <li>Cybersécurité</li>
-            <li>Télécommunications</li>
-            <li>Programmation</li>
+            <li>{% trans %}Réseaux informatiques{% endtrans %}</li>
+            <li>{% trans %}Cybersécurité{% endtrans %}</li>
+            <li>{% trans %}Télécommunications{% endtrans %}</li>
+            <li>{% trans %}Programmation{% endtrans %}</li>
         </ul>
-
         <hr>
     </aside>
-
+ 
     <main class="home-main">
-
         <section class="home-intro">
-            <p class="home-label">PORTFOLIO PERSONNEL</p>
-
-            <h1>Bienvenue sur mon portfolio</h1>
-
-            <h2>À la découverte de mon parcours et de mes projets</h2>
-
-            <p>
-                Bonjour, je m'appelle Paulin Charmillon.
-                Je suis actuellement étudiant en première année
-                de BUT Réseaux et Télécommunications à l'IUT de Roanne.
-            </p>
-
-            <p>
-                Passionné par l'informatique et les nouvelles technologies,
-                je souhaite développer mes compétences dans les réseaux,
-                les systèmes et la cybersécurité.
-            </p>
+            <p class="home-label">{% trans %}PORTFOLIO PERSONNEL{% endtrans %}</p>
+            <h1>{% trans %}Bienvenue sur mon portfolio{% endtrans %}</h1>
+            <h2>{% trans %}À la découverte de mon parcours et de mes projets{% endtrans %}</h2>
+            <p>{% trans %}Bonjour, je m'appelle Paulin Charmillon. Je suis actuellement étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Roanne à l'Université Jean Monnet.{% endtrans %}</p>
+            <p>{% trans %}Passionné par l'informatique et les nouvelles technologies, je souhaite développer mes compétences dans les réseaux, les systèmes et la cybersécurité.{% endtrans %}</p>
         </section>
-
+ 
         <section class="home-section">
-            <h2>À PROPOS DE MOI</h2>
-
-            <p>
-                Curieux et motivé, j'aime comprendre le fonctionnement
-                des technologies qui nous entourent et découvrir
-                de nouvelles solutions informatiques.
-            </p>
-
-            <p>
-                Mon parcours me permet d'acquérir progressivement
-                des compétences techniques et de développer
-                mon autonomie ainsi que mon esprit d'équipe.
-            </p>
+            <h2>{% trans %}À PROPOS DE MOI{% endtrans %}</h2>
+            <p>{% trans %}Curieux et motivé, j'aime comprendre le fonctionnement des technologies qui nous entourent et découvrir de nouvelles solutions informatiques.{% endtrans %}</p>
+            <p>{% trans %}Mon parcours me permet d'acquérir progressivement des compétences techniques et de développer mon autonomie ainsi que mon esprit d'équipe.{% endtrans %}</p>
         </section>
-
+ 
         <section class="home-section">
-            <h2>MES CENTRES D'INTÉRÊT</h2>
-
+            <h2>{% trans %}MES CENTRES D'INTÉRÊT{% endtrans %}</h2>
             <div class="home-interest">
-                <h3>Réseaux et systèmes</h3>
-                <p>Comprendre, configurer et administrer des infrastructures informatiques.</p>
+                <h3>{% trans %}Réseaux et systèmes{% endtrans %}</h3>
+                <p>{% trans %}Comprendre, configurer et administrer des infrastructures informatiques.{% endtrans %}</p>
             </div>
-
             <div class="home-interest">
-                <h3>Cybersécurité</h3>
-                <p>Découvrir les mécanismes de sécurité et les moyens de protéger les systèmes.</p>
+                <h3>{% trans %}Cybersécurité{% endtrans %}</h3>
+                <p>{% trans %}Découvrir les mécanismes de sécurité et les moyens de protéger les systèmes.{% endtrans %}</p>
             </div>
-
             <div class="home-interest">
-                <h3>Programmation</h3>
-                <p>Concevoir des solutions informatiques et développer mes capacités techniques.</p>
+                <h3>{% trans %}Programmation{% endtrans %}</h3>
+                <p>{% trans %}Concevoir des solutions informatiques et développer mes capacités techniques.{% endtrans %}</p>
             </div>
         </section>
-
+ 
         <section class="home-section">
-            <h2>DÉCOUVRIR MON TRAVAIL</h2>
-
-            <p>
-                Retrouvez mon parcours, mes compétences et les projets
-                que je réalise au cours de ma formation.
-            </p>
-
+            <h2>{% trans %}DÉCOUVRIR MON TRAVAIL{% endtrans %}</h2>
+            <p>{% trans %}Retrouvez mon parcours, mes compétences et les projets que je réalise au cours de ma formation.{% endtrans %}</p>
             <div class="home-links">
-                <a href="{{ path('CV') }}">Mon CV</a>
-                <a href="{{ path('portfolio') }}">Mon portfolio</a>
+                <a href="{{ path('CV') }}">{% trans %}Mon CV{% endtrans %}</a>
+                <a href="{{ path('portfolio') }}">{% trans %}Mon portfolio{% endtrans %}</a>
             </div>
         </section>
-
     </main>
-
 </div>
-
 {% endblock %}

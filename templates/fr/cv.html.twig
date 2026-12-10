@@ -3,114 +3,105 @@
 {% block title %}CV{% endblock %}
 
 {% block body %}
-<div style="width: 100%; height: 50dvh; display: flex;">
-  <aside class="cv-left" style="width: 25%; height: 100%; overflow-y: auto;">
-<h2>Parcours</h2>
+<div style="width: 100%; display: flex;">
+    <aside class="cv-left" style="width: 25%;">
+        <h2>{% trans %}Formation{% endtrans %}</h2>
         <div class="item">
-            <div class="dateschool">Sept. 2026 — aujourd’hui</div>
-            <div class="school">IUT de Roanne</div>
+            <div class="dateschool">{% trans %}Sept. 2026 — aujourd’hui{% endtrans %}</div>
+            <div class="school">{% trans %}IUT de Roanne{% endtrans %}</div>
             <p>Université Jean Monnet</p>
             <ul>
-                <li>BUT Réseau et télécommunications — 1re année</li>
+                <li>{% trans %}BUT Réseau et télécommunications — 1re année{% endtrans %}</li>
             </ul>
         </div>
         <div class="item">
             <div class="dateschool">2024–2026</div>
             <div class="school">Lycée Carnot</div>
             <ul>
-                <li>1re et Terminale Baccalauréat général</li>
-                <li>Spécialité NSI</li>
-                <li>Spécialité Physique-Chimie</li>
-                <li>Option Maths complémentaires</li>
-                <li>Bac mention assez bien</li>
+                <li>{% trans %}1re et Terminale Baccalauréat général{% endtrans %}</li>
+                <li>{% trans %}Spécialité NSI{% endtrans %}</li>
+                <li>{% trans %}Spécialité Physique-Chimie{% endtrans %}</li>
+                <li>{% trans %}Option Maths complémentaires{% endtrans %}</li>
+                <li>{% trans %}Bac mention assez bien{% endtrans %}</li>
             </ul>
         </div>
         <div class="item">
             <div class="dateschool">2023–2024</div>
             <div class="school">Lycée Jean-Puy</div>
             <ul>
-                <li>2nde générale</li>
-                <li>Option art et grec ancien</li>
-                <li>Brevet d’initiation en aéronautique (BIA), mention Bien</li>
+                <li>{% trans %}2nde générale{% endtrans %}</li>
+                <li>{% trans %}Option art et grec ancien{% endtrans %}</li>
+                <li>{% trans %}Brevet d’initiation en aéronautique (BIA), mention Bien{% endtrans %}</li>
             </ul>
         </div>
-        <h2>Compétences</h2>
+        <h2>{% trans %}Compétences{% endtrans %}</h2>
         <ul>
-            <li>Traitement des données</li>
-            <li>Adaptabilité au changement</li>
-            <li>Goût du travail en équipe</li>
-        </ul>
-        <h2>Langues</h2>
+                <li>{% trans %}Traitement des données{% endtrans %}</li>
+                <li>{% trans %}Adaptabilité au changement{% endtrans %}</li>
+                <li>{% trans %}Goût du travail en équipe{% endtrans %}</li>
+            </ul>
+        <h2>{% trans %}Langues{% endtrans %}</h2>
         <ul>
-            <li>Anglais (B1)</li>
-            <li>Italien (A2)</li>
-        </ul>
-    <a href="{{ path('telechform') }}" class="btn-outline theme-secondary">Télécharger le CV</a>
-  </aside>
-  <main class="cv-right" style="width: 75%; height: 100%; overflow-y: auto;">
-    <h2>Expériences</h2>
+                <li>{% trans %}Anglais (B1){% endtrans %}</li>
+                <li>{% trans %}Italien (A2){% endtrans %}</li>
+            </ul>
+        <a href="{{ path('telechform') }}" class="btn-outline theme-secondary">{% trans %}Télécharger le CV{% endtrans %}</a>
+    </aside>
+    <main class="cv-right" style="width: 75%;">
+        <h2>{% trans %}Expériences professionnelles{% endtrans %}</h2>
         <section class="timeline">
             <div class="job">
                 <div class="jobhead"><span class="jobtitle">Domaine JB Clair</span><span class="date">2026</span></div>
-                <p class="desc">Vendanges</p>
+                <p class="desc">{% trans %}Vendanges{% endtrans %}</p>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">Recoveo Roanne</span><span class="date">Novembre 2025</span>
-                </div>
-                <p class="desc">Stage d’observation — 1 semaine</p>
+                <div class="jobhead"><span class="jobtitle">Recoveo Roanne</span><span class="date">{% trans %}Novembre 2025{% endtrans %}</span></div>
+                <p class="desc">{% trans %}Stage d’observation — 1 semaine{% endtrans %}</p>
                 <ul>
-                    <li>Observation des différents services de l’entreprise (service client, réparation, récupération de
-                        données, marketing).</li>
-                    <li>Aide au service logistique (disques durs).</li>
-                </ul>
+                <li>{% trans %}Observation des différents services de l’entreprise (service client, réparation, récupération de données, marketing).{% endtrans %}</li>
+                <li>{% trans %}Aide au service logistique (disques durs).{% endtrans %}</li>
+            </ul>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">Service National Universel</span><span
-                        class="date">2024–2025</span></div>
-                <p class="desc">Mission d’intérêt général au Conseil Municipal des Jeunes et des Enfants de Roanne</p>
+                <div class="jobhead"><span class="jobtitle">{% trans %}Service National Universel{% endtrans %}</span><span class="date">2024–2025</span></div>
+                <p class="desc">{% trans %}Mission d’intérêt général au Conseil Municipal des Jeunes et des Enfants de Roanne{% endtrans %}</p>
                 <ul>
-                    <li>Accueil du public au forum jobs d’été.</li>
-                    <li>Accompagnement du Conseil Municipal des Enfants et des Jeunes de Roanne.</li>
-                    <li>Rédaction de comptes-rendus, préparation du conseil et des activités, animation des séances des
-                        jeunes, visite du Sénat.</li>
-                </ul>
+                <li>{% trans %}Accueil du public au forum jobs d’été.{% endtrans %}</li>
+                <li>{% trans %}Accompagnement du Conseil Municipal des Enfants et des Jeunes de Roanne.{% endtrans %}</li>
+                <li>{% trans %}Rédaction de comptes-rendus, préparation du conseil et des activités, animation des séances des jeunes, visite du Sénat.{% endtrans %}</li>
+            </ul>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">Association de solidarité</span><span class="date">2024 et
-                        2025</span></div>
-                <p class="desc">Service bénévole lors d’un repas de charité</p>
+                <div class="jobhead"><span class="jobtitle">{% trans %}Association de solidarité{% endtrans %}</span><span class="date">{% trans %}2024 et 2025{% endtrans %}</span></div>
+                <p class="desc">{% trans %}Service bénévole lors d’un repas de charité{% endtrans %}</p>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">Domaine Vial</span><span class="date">2024 et 2025</span>
-                </div>
-                <p class="desc">Vendanges</p>
+                <div class="jobhead"><span class="jobtitle">Domaine Vial</span><span class="date">{% trans %}2024 et 2025{% endtrans %}</span></div>
+                <p class="desc">{% trans %}Vendanges{% endtrans %}</p>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">Cabinet dentaire de Vincent Glon</span><span
-                        class="date">Janvier 2023</span></div>
-                <p class="desc">Stage d’une semaine</p>
+                <div class="jobhead"><span class="jobtitle">{% trans %}Cabinet dentaire de Vincent Glon{% endtrans %}</span><span class="date">{% trans %}Janvier 2023{% endtrans %}</span></div>
+                <p class="desc">{% trans %}Stage d’une semaine{% endtrans %}</p>
                 <ul>
-                    <li>Observation des actions du métier.</li>
-                    <li>Entretien de l’espace de travail, nettoyage et désinfection du matériel.</li>
-                </ul>
+                <li>{% trans %}Observation des actions du métier.{% endtrans %}</li>
+                <li>{% trans %}Entretien de l’espace de travail, nettoyage et désinfection du matériel.{% endtrans %}</li>
+            </ul>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">MFE Chaudronnerie</span><span class="date">Décembre
-                        2022</span></div>
-                <p class="desc">Stage d’une semaine</p>
+                <div class="jobhead"><span class="jobtitle">MFE Chaudronnerie</span><span class="date">{% trans %}Décembre 2022{% endtrans %}</span></div>
+                <p class="desc">{% trans %}Stage d’une semaine{% endtrans %}</p>
                 <ul>
-                    <li>Observation de création de modèle 3D.</li>
-                    <li>Observation de création de projets.</li>
-                    <li>Soudure sur fer.</li>
-                </ul>
+                <li>{% trans %}Observation de création de modèle 3D.{% endtrans %}</li>
+                <li>{% trans %}Observation de création de projets.{% endtrans %}</li>
+                <li>{% trans %}Soudure sur fer.{% endtrans %}</li>
+            </ul>
             </div>
             <div class="job">
-                <div class="jobhead"><span class="jobtitle">Stage et bénévolat sur des tournages</span><span
-                        class="date">Juillet 2024 et juillet 2025</span></div>
-                <p class="desc">Assistant tournage série télé</p>
-                <p class="desc">Assistant tournage documentaire — février 2023</p>
+                <div class="jobhead"><span class="jobtitle">{% trans %}Stage et bénévolat sur des tournages{% endtrans %}</span><span class="date">{% trans %}Juillet 2024 et juillet 2025{% endtrans %}</span></div>
+                <p class="desc">{% trans %}Assistant tournage série télé{% endtrans %}</p>
+                <p class="desc">{% trans %}Assistant tournage documentaire — février 2023{% endtrans %}</p>
             </div>
         </section>
-  </main>
+    </main>
 </div>
 {% endblock %}

@@ -1,41 +1,39 @@
 {% extends 'base.html.twig' %}
-
-{% block title %}Télécharger mon CV{% endblock %}
-
+ 
+{% block title %}{% trans %}Télécharger mon CV{% endtrans %}{% endblock %}
+ 
 {% block body %}
 <div class="download-page">
     <div class="download-card">
-        <h1>Télécharger le CV</h1>
-        <p>Veuillez renseigner vos coordonnées.</p>
-
+        <h1>{% trans %}Télécharger le CV{% endtrans %}</h1>
+        <p>{% trans %}Veuillez renseigner vos coordonnées.{% endtrans %}</p>
+ 
         <form action="{{ path('CV') }}" method="POST">
-
             <div class="form-group">
-                <label for="nom">Nom</label>
+                <label for="nom">{% trans %}Nom{% endtrans %}</label>
                 <input type="text" id="nom" name="nom" pattern="[A-Za-zÀ-ÖØ-öø-ÿ '\-]+"
-                       placeholder="Votre nom" required>
+                       placeholder="{% trans %}Votre nom{% endtrans %}" required>
             </div>
-
             <div class="form-group">
-                <label for="prenom">Prénom</label>
+                <label for="prenom">{% trans %}Prénom{% endtrans %}</label>
                 <input type="text" id="prenom" name="prenom" pattern="[A-Za-zÀ-ÖØ-öø-ÿ '\-]+"
-                       placeholder="Votre prénom" required>
+                       placeholder="{% trans %}Votre prénom{% endtrans %}" required>
             </div>
-
             <div class="form-group">
-                <label for="email">Adresse e-mail</label>
+                <label for="email">{% trans %}Adresse e-mail{% endtrans %}</label>
                 <input type="email" id="email" name="email" pattern=".+\.[A-Za-z]{2,}"
-                       placeholder="vous@exemple.fr" required>
+                       placeholder="{% trans %}vous@exemple.fr{% endtrans %}" required>
             </div>
-
-            <a href={{ path('download_cv') }} type="submit" class="btn-download">
-                Télécharger
+ 
+            <a href="{{ path('download_cv') }}" class="btn-download">
+                {% trans %}Télécharger{% endtrans %}
             </a>
         </form>
-
+ 
         <a class="back-link" href="{{ path('CV') }}">
-            Retour au CV
+            {% trans %}Retour au CV{% endtrans %}
         </a>
     </div>
 </div>
 {% endblock %}
+ 
