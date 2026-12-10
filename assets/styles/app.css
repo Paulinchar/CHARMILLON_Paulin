@@ -1,3 +1,6 @@
+* {
+    box-sizing: border-box
+}
 body {
     background-color: rgb(255, 255, 255);
     font-family: Arial, Helvetica, sans-serif;
@@ -8,7 +11,39 @@ main {
     min-height: 100vh
 }
 
-h2 {
+.cv-left{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #153b55;
+    color: #fff;
+    padding: 10px 25px;
+    min-height: 100vh
+}
+.cv-left h2 {
+    font-size: 17px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #9bb4c4;
+    padding-bottom: 8px;
+    margin: 24px 0 13px;
+    color: #fff
+}
+
+.cv-left p {
+    margin: 8px 0
+}
+
+.cv-left li {
+    font-size: 13px;
+    line-height: 1.45
+}
+
+.cv-left ul {
+    padding-left: 17px;
+    margin: 8px 0 15px
+}
+
+body h2 {
     font-size: 17px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -89,4 +124,98 @@ body {
 .job li {
     font-size: 13px;
     line-height: 1.45
+}
+
+.item {
+    margin: 13px 0
+}
+
+.dateschool {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #b9d1df
+}
+
+.school {
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 5px 0
+}
+
+
+.download-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f5f8;
+    padding: 20px;
+}
+
+.download-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.download-card h1 {
+    text-align: center;
+    color: #153b55;
+    margin-bottom: 10px;
+}
+
+.download-card p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #153b55;
+}
+
+.btn-download {
+    width: 100%;
+    padding: 13px;
+    background: #153b55;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-download:hover {
+    background: #245c7d;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #153b55;
+    text-decoration: none;
 }

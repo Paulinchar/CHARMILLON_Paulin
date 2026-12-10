@@ -5,6 +5,7 @@
         <title>{% block title %}Bonjour!{% endblock %}</title>
         <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22><text y=%221.2em%22 font-size=%2296%22>⚫️</text><text y=%221.3em%22 x=%220.2em%22 font-size=%2276%22 fill=%22%23fff%22>sf</text></svg>">
         <link rel="stylesheet" href="https://bootswatch.com/6/brite/bootstrap.min.css">
+        <link rel="stylesheet" href = "../assets/styles/app.css">
         {% block stylesheets %}{% endblock %}
 
         {% block javascripts %}
@@ -21,7 +22,7 @@
     <body>
     <nav class="navbar lg:navbar-expand bg-2" data-bs-theme="dark">
   <div class="container-fluid">
-    <a class="navbar-brand" href="/">Accueil</a>
+    <a class="navbar-brand" href="{{path('Accueil')}}">Accueil</a>
     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
     </button>
@@ -33,19 +34,22 @@
       <div class="drawer-body">
         <ul class="nav navbar-nav me-auto">
           <li class="nav-item">
-            <a class="nav-link" href="/cv">Mon CV</a>
+            <a class="nav-link" href="{{path('CV')}}">Mon CV</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/portfolio">Mon Portfolio</a>
+            <a class="nav-link" href="{{path('portfolio')}}">Mon Portfolio</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/loisirs">À propos de moi</a>
+            <a class="nav-link" href="{{path('loisirs')}}">À propos de moi</a>
+          </li>
+        <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Langues</button>
+            <div class="menu" data-bs-theme="light">
+              <a class="menu-item" href="#">Français</a>
+              <a class="menu-item" href="#">English</a>
+            </div>
           </li>
         </ul>
-        <form class="hstack gap-2" role="chercher">
-          <input class="form-control" type="chercher" placeholder="chercher" aria-label="chercher" data-bs-theme="light">
-          <button class="btn-solid theme-secondary" type="submit">chercher</button>
-        </form>
       </div>
     </dialog>
   </div>
