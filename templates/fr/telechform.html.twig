@@ -12,13 +12,13 @@
 
             <div class="form-group">
                 <label for="nom">Nom</label>
-                <input type="text" id="nom" name="nom" pattern="[A-Za-zÀ-ÿ '-]+"
+                <input type="text" id="nom" name="nom" pattern="[A-Za-zÀ-ÖØ-öø-ÿ '\-]+"
                        placeholder="Votre nom" required>
             </div>
 
             <div class="form-group">
                 <label for="prenom">Prénom</label>
-                <input type="text" id="prenom" name="prenom" pattern="[A-Za-zÀ-ÿ '-]+"
+                <input type="text" id="prenom" name="prenom" pattern="[A-Za-zÀ-ÖØ-öø-ÿ '\-]+"
                        placeholder="Votre prénom" required>
             </div>
 
@@ -28,9 +28,9 @@
                        placeholder="vous@exemple.fr" required>
             </div>
 
-            <button type="submit" class="btn-download">
+            <a href={{ path('download_cv') }} type="submit" class="btn-download">
                 Télécharger
-            </button>
+            </a>
         </form>
 
         <a class="back-link" href="{{ path('CV') }}">

@@ -5,6 +5,7 @@ namespace App\Controller;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
+use Symfony\Component\HttpFoundation\ResponseHeaderBag;
 
 final class PortailController extends AbstractController
 {
@@ -36,5 +37,18 @@ final class PortailController extends AbstractController
     public function telechform(): Response
     {
         return $this->render('fr/telechform.html.twig');
+    }
+    #[Route('/telechargement-cv', name: 'download_cv')]
+    public function downloadCv(): Response{
+        $file = $this->getParameter('kernel.project_dir')
+        . '/assets/downloadables/fr/CV_PAULIN.pdf';
+        if (!file_exists($file)) {
+            throw $this->createNotFoundException('Fichier CV introuvable.');
+        }
+        return $this->file(
+        $file,
+        'CV_PAULIN.pdf',
+        ResponseHeaderBag::DISPOSITION_ATTACHMENT
+    );
     }
 }

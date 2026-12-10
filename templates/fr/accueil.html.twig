@@ -1,8 +1,111 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Accueil{% endblock %}
+{% block title %}Accueil | Paulin Charmillon{% endblock %}
 
 {% block body %}
-    <h1>Bienvenue sur mon site</h1>
-    
+
+<div class="home-container">
+
+    <aside class="home-sidebar">
+        <div class="home-avatar">PC</div>
+
+        <h2>PAULIN<br>CHARMILLON</h2>
+        <p>Étudiant en BUT Réseaux et Télécommunications</p>
+
+        <hr>
+
+        <h3>PROFIL</h3>
+        <p>Sérieux, attentif, ouvert et curieux.</p>
+
+        <h3>FORMATION</h3>
+        <p>2026 — Aujourd'hui</p>
+        <strong>IUT de Roanne</strong>
+        <p>BUT Réseaux et Télécommunications</p>
+
+        <h3>DOMAINES</h3>
+        <ul>
+            <li>Réseaux informatiques</li>
+            <li>Cybersécurité</li>
+            <li>Télécommunications</li>
+            <li>Programmation</li>
+        </ul>
+
+        <hr>
+    </aside>
+
+    <main class="home-main">
+
+        <section class="home-intro">
+            <p class="home-label">PORTFOLIO PERSONNEL</p>
+
+            <h1>Bienvenue sur mon portfolio</h1>
+
+            <h2>À la découverte de mon parcours et de mes projets</h2>
+
+            <p>
+                Bonjour, je m'appelle Paulin Charmillon.
+                Je suis actuellement étudiant en première année
+                de BUT Réseaux et Télécommunications à l'IUT de Roanne.
+            </p>
+
+            <p>
+                Passionné par l'informatique et les nouvelles technologies,
+                je souhaite développer mes compétences dans les réseaux,
+                les systèmes et la cybersécurité.
+            </p>
+        </section>
+
+        <section class="home-section">
+            <h2>À PROPOS DE MOI</h2>
+
+            <p>
+                Curieux et motivé, j'aime comprendre le fonctionnement
+                des technologies qui nous entourent et découvrir
+                de nouvelles solutions informatiques.
+            </p>
+
+            <p>
+                Mon parcours me permet d'acquérir progressivement
+                des compétences techniques et de développer
+                mon autonomie ainsi que mon esprit d'équipe.
+            </p>
+        </section>
+
+        <section class="home-section">
+            <h2>MES CENTRES D'INTÉRÊT</h2>
+
+            <div class="home-interest">
+                <h3>Réseaux et systèmes</h3>
+                <p>Comprendre, configurer et administrer des infrastructures informatiques.</p>
+            </div>
+
+            <div class="home-interest">
+                <h3>Cybersécurité</h3>
+                <p>Découvrir les mécanismes de sécurité et les moyens de protéger les systèmes.</p>
+            </div>
+
+            <div class="home-interest">
+                <h3>Programmation</h3>
+                <p>Concevoir des solutions informatiques et développer mes capacités techniques.</p>
+            </div>
+        </section>
+
+        <section class="home-section">
+            <h2>DÉCOUVRIR MON TRAVAIL</h2>
+
+            <p>
+                Retrouvez mon parcours, mes compétences et les projets
+                que je réalise au cours de ma formation.
+            </p>
+
+            <div class="home-links">
+                <a href="{{ path('CV') }}">Mon CV</a>
+                <a href="{{ path('portfolio') }}">Mon portfolio</a>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
 {% endblock %}
