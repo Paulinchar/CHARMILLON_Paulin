@@ -41,7 +41,7 @@ final class PortailController extends AbstractController
     #[Route('/telechargement-cv', name: 'download_cv')]
     public function downloadCv(): Response{
         $file = $this->getParameter('kernel.project_dir')
-        . '/assets/downloadables/fr/CV_PAULIN.pdf';
+        . '/public/CV_PAULIN.pdf';
         if (!file_exists($file)) {
             throw $this->createNotFoundException('Fichier CV introuvable.');
         }

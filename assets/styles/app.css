@@ -517,3 +517,22 @@ body {
     border-radius: 6px;
 }
 .lang-menu a:hover { background: #e9ecef; }
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.skill-card {
+    display: block;
+    padding: 22px;
+    border: 2px solid #173b55;
+    border-radius: 10px;
+    color: #173b55;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+.skill-card:hover { background: #dce8ef; color: #173b55; }
+
+[id="connecter"], [id="administrer"], [id="programmer"] { scroll-margin-top: 20px; }
