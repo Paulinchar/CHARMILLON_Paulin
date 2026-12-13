@@ -38,6 +38,7 @@ final class PortailController extends AbstractController
     {
         return $this->render('fr/telechform.html.twig');
     }
+    
     #[Route('/telechargement-cv', name: 'download_cv')]
     public function downloadCv(): Response{
         $file = $this->getParameter('kernel.project_dir')
@@ -51,4 +52,16 @@ final class PortailController extends AbstractController
         ResponseHeaderBag::DISPOSITION_ATTACHMENT
     );
     }
-}
+
+
+    #[Route('/contact', name: 'contact')]
+    public function contact(): Response{
+        return $this->render('fr/contact.html.twig', [
+            'nom' => 'PAULIN CHARMILLON',
+            'email' => 'paulin.charmillon3@outlook.com',
+            'ville' => 'Roanne, France',
+            'telephone' => '06 00 00 00 00',
+            'github' => 'https://github.com/Paulinchar',
+        ]);
+    }
+    }

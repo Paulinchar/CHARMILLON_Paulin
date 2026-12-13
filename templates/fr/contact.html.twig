@@ -1,0 +1,34 @@
+{% extends 'base.html.twig' %}
+ 
+{% block title %}{{ 'Me contacter'|trans }} | Paulin Charmillon{% endblock %}
+ 
+{% block body %}
+<main class="ct">
+    <h1 class="ct-name">{{ nom }}</h1>
+    <p class="ct-sub">{{ 'Me contacter'|trans }}</p>
+ 
+    <div class="ct-grid">
+        <a class="ct-card" href="mailto:{{ email }}">
+            <span class="ct-label">{{ 'E-mail'|trans }}</span>
+            <span>{{ email }}</span>
+        </a>
+        <a class="ct-card" href="tel:{{ telephone|replace({' ': ''}) }}">
+            <span class="ct-label">{{ 'Téléphone'|trans }}</span>
+            <span>{{ telephone }}</span>
+        </a>
+        <div class="ct-card">
+            <span class="ct-label">{{ 'Ville'|trans }}</span>
+            <span>{{ ville }}</span>
+        </div>
+        <a class="ct-card" href="{{ github }}" target="_blank" rel="noopener">
+            <span class="ct-label">GitHub</span>
+            <span>{{ github|replace({'https://': ''}) }}</span>
+        </a>
+        <a class="ct-card" href="https://www.linkedin.com/in/paulin-charmillon-7b3684449/" target="_blank" rel="noopener">
+            <span class="ct-label">LinkedIn</span>
+            <span>https://www.linkedin.com/in/paulin-charmillon-7b3684449/</span>
+        </a>
+    </div>
+</main>
+{% endblock %}
+ 
