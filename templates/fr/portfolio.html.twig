@@ -3,7 +3,6 @@
 {% block title %}Portfolio | Paulin Charmillon{% endblock %}
  
 {% block body %}
-{# Données du portfolio : à modifier ici quand tu ajoutes une preuve ou une analyse. #}
 {% set competences = [
     { id: "administrer", titre: "Administrer les réseaux et l'Internet", niveau: "Assister l'administrateur du réseau", acs: [
             {"titre": "Maîtriser les lois fondamentales de l'électricité afin d'intervenir sur des équipements de réseaux et télécommunications", "ressource": "R1.04", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
@@ -38,9 +37,7 @@
         onclick="var d=document.querySelectorAll('.pf-ac');var o=Array.prototype.some.call(d,function(x){return !x.open;});d.forEach(function(x){x.open=o;});this.textContent=o?this.dataset.close:this.dataset.open;">{{ 'Tout déplier'|trans }}</button>
  
     <header class="pf-header">
-        <p class="home-label">{{ 'PORTFOLIO PERSONNEL'|trans }}</p>
         <h1>{{ 'Mon portfolio'|trans }}</h1>
-        <p>{{ 'Choisis une compétence pour consulter mes apprentissages critiques, mon analyse (modèle de Gibbs) et mes preuves.'|trans }}</p>
     </header>
  
     <nav class="pf-buttons">
@@ -68,7 +65,7 @@
                         {% endif %}
  
                         {% if ac.gibbs[0] %}
-                            <h3>{{ 'Analyse réflexive (modèle de Gibbs)'|trans }}</h3>
+                            <h3>{{ 'Analyse réflexive'|trans }}</h3>
                             <ol class="pf-gibbs">
                                 {% for etape in etapes %}
                                     <li>

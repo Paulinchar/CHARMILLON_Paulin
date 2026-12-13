@@ -60,8 +60,7 @@
             <h2>{% trans %}DÉCOUVRIR MON TRAVAIL{% endtrans %}</h2>
             <p>{% trans %}Retrouvez mon parcours, mes compétences et les projets que je réalise au cours de ma formation.{% endtrans %}</p>
             <div class="home-links">
-                <a href="{{ path('CV') }}">{% trans %}Mon CV{% endtrans %}</a>
-                <a href="{{ path('portfolio') }}">{% trans %}Mon portfolio{% endtrans %}</a>
+                <a class="btn-outline theme-secondary" href="{{ path('CV') }}">{% trans %}Mon CV{% endtrans %}</a>
             </div>
         </section>
         <section class="home-section">
@@ -77,9 +76,9 @@
         <section class="home-section">
             <h2>{{ 'MES COMPÉTENCES'|trans }}</h2>
             <div class="skills">
-                <a class="skill-card" href="{{ path('portfolio') }}#connecter">{{ "Connecter les entreprises et les usagers"|trans }}</a>
-                <a class="skill-card" href="{{ path('portfolio') }}#administrer">{{ "Administrer les réseaux et l'Internet"|trans }}</a>
-                <a class="skill-card" href="{{ path('portfolio') }}#programmer">{{ "Créer des outils et des applications informatiques pour les R&T (programmer)"|trans }}</a>
+                <a class="skill-card" class="btn-outline theme-secondary" href="{{ path('portfolio') }}#connecter">{{ "Connecter les entreprises et les usagers"|trans }}</a>
+                <a class="skill-card" class="btn-outline theme-secondary" href="{{ path('portfolio') }}#administrer">{{ "Administrer les réseaux et l'Internet"|trans }}</a>
+                <a class="skill-card" class="btn-outline theme-secondary" href="{{ path('portfolio') }}#programmer">{{ "Créer des outils et des applications informatiques pour les R&T (programmer)"|trans }}</a>
             </div>
         </section>
     </main>
