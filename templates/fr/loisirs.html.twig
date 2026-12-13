@@ -1,14 +1,43 @@
 {% extends 'base.html.twig' %}
-
-{% block title %}Hello PortailController!{% endblock %}
-
+ 
+{% block title %}{% trans %}Mes loisirs{% endtrans %} | Paulin Charmillon{% endblock %}
+ 
 {% block body %}
-<style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
-</style>
-
-<div class="example-wrapper">
-    <h1>Loisirs</h1>
-</div>
+<main class="lo">
+    <section class="lo-hero" style="background-image: url('/montagne.jpg');">
+        <div class="lo-text">
+            <h1>{% trans %}Mes loisirs{% endtrans %}</h1>
+            <h2>{% trans %}Randonnée et ski{% endtrans %}</h2>
+            <p>{% trans %}J'aime la randonnée et le ski, car c'est apaisant. Me retrouver en pleine montagne me permet de me détendre et de me ressourcer.{% endtrans %}</p>
+        </div>
+    </section>
+ 
+    <section class="lo-cols">
+        <article class="lo-col" style="background-image: url('/livre.jpg');">
+            <div class="lo-text">
+                <h2>{% trans %}Lecture{% endtrans %}</h2>
+                <p>{% trans %}J'aime lire, en particulier les romans de Bernard Werber.{% endtrans %}</p>
+            </div>
+        </article>
+        <article class="lo-col" style="background-image: url('/musique.jpg');">
+            <div class="lo-text">
+                <h2>{% trans %}Musique{% endtrans %}</h2>
+                <p>{% trans %}J'aime la musique, notamment Justice, les Daft Punk et Gorillaz.{% endtrans %}</p>
+            </div>
+        </article>
+        <article class="lo-col" style="background-image: url('/cinema.jpg');">
+            <div class="lo-text">
+                <h2>{% trans %}Cinéma{% endtrans %}</h2>
+                <p>{% trans %}J'aime aller au cinéma pour voir des films comme Avatar ou La Grande Vadrouille.{% endtrans %}</p>
+            </div>
+        </article>
+    </section>
+ 
+    <section class="lo-games" style="background-image: url('/jeux.jpg');">
+        <div class="lo-text">
+            <h2>{% trans %}Jeux de société{% endtrans %}</h2>
+            <p>{% trans %}J'aime les jeux de société.{% endtrans %}</p>
+        </div>
+    </section>
+</main>
 {% endblock %}

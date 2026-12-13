@@ -5,45 +5,46 @@
 {% block body %}
 {# Données du portfolio : à modifier ici quand tu ajoutes une preuve ou une analyse. #}
 {% set competences = [
-    { id: "connecter", code: "RT2", titre: "Connecter les entreprises et les usagers", niveau: "Découvrir les transmissions et la ToIP", acs: [
-            {"code": "AC12.01", "titre": "Mesurer et analyser les signaux", "ressource": "SAE1.03,R1.13,R1.04", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC12.02", "titre": "Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement", "ressource": "SAE1.03,R1.04", "gibbs": ["analise de la modélisation mathématique d'une transmission elementaire", "stress car utilisation de la fonction math pour la première fois puis de la fièreté d'avoir réussi", "1 signal passe dans le pont diviseur avec un capacitor puis vas dans l'osiloscope l'autre vas directement dans l'osciloscope et la fonction mathématique renvoie bien le schéma demandé", "J'ai utilisé me sconnaissances en éléctronique et en math sur le paramétrage de l'osiloscope", "J'ai réussi à rééxécuter le processus de manière automatique lorsqu'il m'as été demandé et ai compris les paramètre simples de la modélisation.", "aucun"], "note": 3, "type": "Capture d'écran annotée", "doc": "capture d'écran d'un osciloscope", "date": "12/12/2026", "contexte": "utiliser la fonction mathématique - sur deux signaux emanants d'un pont diviseur de tension.", "desc": "analise de la modélisation mathématique d'une transmission elementaire", "image": "/uploads/preuves/AC12.02.png", "fichier": "", "extrait": ""},
-            {"code": "AC12.03", "titre": "Déployer des supports de transmission", "ressource": "R1.05", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC12.04", "titre": "Connecter les systèmes de ToIP", "ressource": "", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC12.05", "titre": "Communiquer avec un tiers (client, collaborateur...) et adapter son discours et sa langue à son interlocuteur", "ressource": "SAE1.03", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""}
+    { id: "administrer", titre: "Administrer les réseaux et l'Internet", niveau: "Assister l'administrateur du réseau", acs: [
+            {"titre": "Maîtriser les lois fondamentales de l'électricité afin d'intervenir sur des équipements de réseaux et télécommunications", "ressource": "R1.04", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Comprendre l'architecture et les fondements des systèmes numériques, les principes du codage de l'information, des communications et de l'Internet", "ressource": "R1.01b,R1.08,R1.02", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Configurer les fonctions de base du réseau local", "ressource": "R1.01b,R1.03", "gibbs": ["J'ai créé des VLAN pour regrouper plusieurs ports d'un switch, en lui attribuant un nom et une adresse IP.", "J'étais sceptique au départ, car c'était la première fois que je configurais un switch. La prise en main a finalement été plus simple que je ne le pensais.", "Le PC branché sur le switch a bien pu se connecter au reste du réseau, mais uniquement sur les VLAN disponibles.", "J'ai utilisé les commandes vues en cours et données dans le TP.", "J'ai réussi à réutiliser efficacement ce que j'avais appris, et ma configuration est fonctionnelle."], "note": 4, "type": "Extrait de fichier de configuration", "doc": "TP2 : configurer un switch", "date": "12/12/2026", "contexte": "Lors d'un TP, il fallait connecter notre switch à un réseau et réussir à communiquer avec lui.", "desc": "Création de VLAN pour regrouper plusieurs ports d'un switch, avec un nom de switch et une adresse IP définis.", "image": "/uploads/preuves/AC11.03.png", "fichier": "", "extrait": ""},
+            {"titre": "Maîtriser les rôles et les principes fondamentaux des systèmes d'exploitation afin d'interagir avec ceux-ci pour la configuration et l'administration des réseaux et services fournis", "ressource": "R1.01b,R1.08,R1.01c", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Savoir identifier les dysfonctionnements du réseau local", "ressource": "R1.01b,SAE1.03", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Installer un poste client, expliquer la procédure mise en place", "ressource": "R1.08", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""}
     ] },
-    { id: "administrer", code: "RT1", titre: "Administrer les réseaux et l'Internet", niveau: "Assister l'administrateur du réseau", acs: [
-            {"code": "AC11.01", "titre": "Maîtriser les lois fondamentales de l'électricité afin d'intervenir sur des équipements de réseaux et télécommunications", "ressource": "R1.04", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC11.02", "titre": "Comprendre l'architecture et les fondements des systèmes numériques, les principes du codage de l'information, des communications et de l'Internet", "ressource": "R1.01b,R1.08,R1.02", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC11.03", "titre": "Configurer les fonctions de base du réseau local", "ressource": "R1.01b,R1.03", "gibbs": ["création de vlans pour un groupe de port multiples définis avce un nom de switch et un ip.", "sceptique car c'est la première fois mais prise e nmain plus simple que se que je pensais", "le pc branché a uswitch à bien pu se connecter a ureste du réseau seulement sur les vlans disponibles.", "j'ai utilisé les commandes vues en cour et données dans le TP", "j'ai réussis à réutiliser ce que j'avais appris de manière efficace et fonctionnelle", "faire un petit sous-réseau sur cisco packet tracker pour ne pas perdre la main avant fin janvier"], "note": 4, "type": "Extrait de fichier de configurationExtrait ciblé d'un rapport de SAE ou de projet", "doc": "TP2 configurer un switch", "date": "12/12/2026", "contexte": "R1.03 TP où il faut connecter notre switch à un réseau et réussir à communiquer avec celui-ci", "desc": "création de vlans pour un groupe de port multiples définis avce un nom de switch et un ip.", "image": "/uploads/preuves/AC11.03.png", "fichier": "", "extrait": ""},
-            {"code": "AC11.04", "titre": "Maîtriser les rôles et les principes fondamentaux des systèmes d'exploitation afin d'interagir avec ceux-ci pour la configuration et l'administration des réseaux et services fournis", "ressource": "R1.01b,R1.08,R1.01c", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC11.05", "titre": "Savoir identifier les dysfonctionnements du réseau local", "ressource": "R1.01b,SAE1.03", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC11.06", "titre": "Installer un poste client, expliquer la procédure mise en place", "ressource": "R1.08", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""}
+    { id: "connecter", titre: "Connecter les entreprises et les usagers", niveau: "Découvrir les transmissions et la ToIP", acs: [
+            {"titre": "Mesurer et analyser les signaux", "ressource": "SAE1.03,R1.13,R1.04", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement", "ressource": "SAE1.03,R1.04", "gibbs": ["J'ai analysé la modélisation mathématique d'une transmission élémentaire.", "J'ai d'abord été stressé, car c'était la première fois que j'utilisais cette fonction mathématique de l'oscilloscope, puis fier d'avoir réussi.", "Un premier signal passe dans un pont diviseur avec un condensateur avant d'arriver à l'oscilloscope, tandis que le second y arrive directement. La fonction mathématique affiche bien le schéma attendu.", "J'ai utilisé mes connaissances en électronique et en mathématiques pour paramétrer l'oscilloscope.", "J'ai su refaire la manipulation de façon autonome quand on me l'a demandé, et j'ai compris les paramètres de base de la modélisation."], "note": 3, "type": "Capture d'écran annotée", "doc": "Capture d'écran d'un oscilloscope", "date": "12/12/2026", "contexte": "Utilisation de la fonction mathématique de soustraction (−) sur deux signaux issus d'un pont diviseur de tension.", "desc": "Analyse de la modélisation mathématique d'une transmission élémentaire.", "image": "/uploads/preuves/AC12.02.png", "fichier": "", "extrait": ""},
+            {"titre": "Déployer des supports de transmission", "ressource": "R1.05", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Connecter les systèmes de ToIP", "ressource": "", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Communiquer avec un tiers (client, collaborateur...) et adapter son discours et sa langue à son interlocuteur", "ressource": "SAE1.03", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""}
     ] },
-    { id: "programmer", code: "RT3", titre: "Créer des outils et des applications informatiques pour les R&T", niveau: "S'intégrer dans un service informatique", acs: [
-            {"code": "AC13.01", "titre": "Utiliser un système informatique et ses outils", "ressource": "R1.01b,R1.07,R1.08", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC13.02", "titre": "Lire, exécuter, corriger et modifier un programme", "ressource": "R1.07,R1.08,SAE1.05", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC13.03", "titre": "Traduire un algorithme, dans un langage et pour un environnement donné", "ressource": "R1.07,R1.08", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC13.04", "titre": "Connaître l'architecture et les technologies d'un site Web", "ressource": "SAE1.04,R1.09", "gibbs": ["", "", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
-            {"code": "AC13.05", "titre": "Choisir les mécanismes de gestion de données adaptés au développement de l'outil et argumenter ses choix", "ressource": "", "gibbs": ["en SAE1.05 créer un programme qui manipule un fichier ical pour le transformer en excel", "stress avant car je n'ai jamais traité un autre type de fichier qu'un fichier texte", "tout à fonctionné après avoir une fonction 2 variables qui rescevaient 3 argument au lieu de 2,e précisé tout marchais selon le cahier des charges. le fichier en csv se créé et peut être ouvert avec les résultats visibles", "j'ai mobilisé mes aqcuis en python sur la manipulatoin de fichier,de fonctions et de dictionnaires / tableaux.", "J'ai retenu comment on récupère des données d'un fichier pour les mettres dans un autre afin de les analiser.", "tester de tout refaire de zero pour la fin des vacances de noel. dema,nder a l'ia pour tester avec un nouveau type de fihcier."], "note": 4, "type": "Script ou code développé (commenté)", "doc": "tris(bulles,peigne,séléction)", "date": "25/11/2026", "contexte": "R1.07", "desc": "Chaque programme manipule une liste de manière différente pour avoir un résultat souhaité.", "image": "", "fichier": "/uploads/preuves/AC13.05.c", "extrait": "void tri_bulles(int T[], int n){\n    int ech=1;\n    int i,j;\n    i = n; //n = taille du tableau T\n    while (i>0 && ech == 1){ //On parcour tout le tableau pour trouver le maximum\n        ech = 0;\n        j = 0;\n        while (j < i-1){ \n        if (T[j] > T[j+1]){\n            echanger(&T[j],&T[j+1]);\n            ech = 1;\n        }\n        j = j + 1;\n        }\n        i = i - 1;\n    }\n}"},
-            {"code": "AC13.06", "titre": "S'intégrer dans un environnement propice au développement et au travail collaboratif", "ressource": "SAE1.03,SAE1.04,SAE1.05", "gibbs": ["", "", "", "", "", ""], "note": 3, "type": "Extrait de  projet(Github)", "doc": "site web paulin charmillon", "date": "11/12/2026", "contexte": "Créer un site web pour présenter son prtfolio, son CV et ses loisirs.", "desc": "pull et push, clone <url>, git config user.name, git config user.email, git commit -m <changement>", "image": "/uploads/preuves/AC13.06.png", "fichier": "", "extrait": ""}
+    { id: "programmer", titre: "Créer des outils et des applications informatiques pour les R&T", niveau: "S'intégrer dans un service informatique", acs: [
+            {"titre": "Utiliser un système informatique et ses outils", "ressource": "R1.01b,R1.07,R1.08", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Lire, exécuter, corriger et modifier un programme", "ressource": "R1.07,R1.08,SAE1.05", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Traduire un algorithme, dans un langage et pour un environnement donné", "ressource": "R1.07,R1.08", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Connaître l'architecture et les technologies d'un site Web", "ressource": "SAE1.04,R1.09", "gibbs": ["", "", "", "", ""], "note": 0, "type": "", "doc": "", "date": "", "contexte": "", "desc": "", "image": "", "fichier": "", "extrait": ""},
+            {"titre": "Choisir les mécanismes de gestion de données adaptés au développement de l'outil et argumenter ses choix", "ressource": "", "gibbs": ["Dans la SAE 1.05, j'ai créé un programme qui lit un fichier iCal pour le transformer en fichier Excel.", "J'étais stressé avant de commencer, car je n'avais jamais traité d'autre type de fichier qu'un fichier texte.", "Tout a fonctionné une fois corrigée une erreur : une fonction attendait 2 paramètres mais en recevait 3. Le programme respectait ensuite le cahier des charges : le fichier CSV est créé et s'ouvre avec les résultats visibles.", "J'ai mobilisé mes acquis en Python sur la manipulation de fichiers, de fonctions et de dictionnaires ou tableaux.", "J'ai retenu comment récupérer les données d'un fichier pour les placer dans un autre afin de les analyser."], "note": 4, "type": "Script ou code développé (commenté)", "doc": "Tris à bulles, à peigne et par sélection", "date": "25/11/2026", "contexte": "Ressource R1.07", "desc": "Chaque programme trie une liste d'une manière différente pour obtenir le résultat voulu.", "image": "", "fichier": "/uploads/preuves/AC13.05.c", "extrait": "void tri_bulles(int T[], int n){\n    int ech=1;\n    int i,j;\n    i = n; //n = taille du tableau T\n    while (i>0 && ech == 1){ //On parcour tout le tableau pour trouver le maximum\n        ech = 0;\n        j = 0;\n        while (j < i-1){ \n        if (T[j] > T[j+1]){\n            echanger(&T[j],&T[j+1]);\n            ech = 1;\n        }\n        j = j + 1;\n        }\n        i = i - 1;\n    }\n}"},
+            {"titre": "S'intégrer dans un environnement propice au développement et au travail collaboratif", "ressource": "SAE1.03,SAE1.04,SAE1.05", "gibbs": ["", "", "", "", ""], "note": 3, "type": "Extrait de projet (GitHub)", "doc": "Site web de Paulin Charmillon", "date": "11/12/2026", "contexte": "Création d'un site web pour présenter mon portfolio, mon CV et mes loisirs.", "desc": "Commandes Git utilisées : pull, push, clone <url>, git config user.name, git config user.email et git commit -m <message>.", "image": "/uploads/preuves/AC13.06.png", "fichier": "", "extrait": ""}
     ] }
 ] %}
 {% set etapes = [
-    "Expérience", "Sentiments", "Évaluation", "Analyse", "Conclusion", "Plan d'action"
+    "Expérience", "Sentiments", "Évaluation", "Analyse", "Conclusion"
 ] %}
  
 <main class="pf">
+    <button type="button" class="pf-toggle" data-open="{{ 'Tout déplier'|trans }}" data-close="{{ 'Tout replier'|trans }}"
+        onclick="var d=document.querySelectorAll('.pf-ac');var o=Array.prototype.some.call(d,function(x){return !x.open;});d.forEach(function(x){x.open=o;});this.textContent=o?this.dataset.close:this.dataset.open;">{{ 'Tout déplier'|trans }}</button>
+ 
     <header class="pf-header">
         <p class="home-label">{{ 'PORTFOLIO PERSONNEL'|trans }}</p>
         <h1>{{ 'Mon portfolio'|trans }}</h1>
-        <p>{{ 'Choisis une compétence pour consulter mes apprentissages critiques, mon analyse (modèle de Gibbs) et mes preuves.'|trans }}</p>
     </header>
  
     <nav class="pf-buttons">
         {% for c in competences %}
             <a class="pf-button" href="#{{ c.id }}">
-                <span class="pf-code">{{ c.code }}</span>
                 <span>{{ c.titre|trans }}</span>
             </a>
         {% endfor %}
@@ -51,13 +52,13 @@
  
     {% for c in competences %}
         <section class="pf-section" id="{{ c.id }}">
-            <h2>{{ c.code }} – {{ c.titre|trans }}</h2>
+            <h2>{{ c.titre|trans }}</h2>
             <p class="pf-niveau">{{ 'Niveau'|trans }} : {{ c.niveau|trans }}</p>
  
             {% for ac in c.acs %}
                 <details class="pf-ac">
                     <summary>
-                        <strong>{{ ac.code }}</strong> – {{ ac.titre }}
+                        {{ ac.titre }}
                     </summary>
  
                     <div class="pf-body">
@@ -91,15 +92,17 @@
                                 {% if ac.desc %}<li><strong>Description :</strong> {{ ac.desc }}</li>{% endif %}
                             </ul>
  
-                            {% if ac.image %}
-                                <a href="{{ ac.image }}" target="_blank" rel="noopener">
-                                    <img class="pf-proof" src="{{ ac.image }}" alt="{{ 'Preuve'|trans }} {{ ac.code }}">
-                                </a>
-                            {% endif %}
-                            {% if ac.extrait %}
-                                <pre class="pf-code-proof"><code>{{ ac.extrait }}</code></pre>
-                                <a href="{{ ac.fichier }}" download>{{ 'Télécharger le fichier'|trans }}</a>
-                            {% endif %}
+                            <div class="pf-proof-media">
+                                {% if ac.image %}
+                                    <a href="{{ ac.image }}" target="_blank" rel="noopener">
+                                        <img class="pf-proof" src="{{ ac.image }}" alt="{{ 'Preuve'|trans }}">
+                                    </a>
+                                {% endif %}
+                                {% if ac.extrait %}
+                                    <pre class="pf-code-proof"><code>{{ ac.extrait }}</code></pre>
+                                    <a href="{{ ac.fichier }}" download>{{ 'Télécharger le fichier'|trans }}</a>
+                                {% endif %}
+                            </div>
                         {% else %}
                             <p class="pf-empty">{{ "Aucune preuve n'a encore été déposée pour cet apprentissage critique."|trans }}</p>
                         {% endif %}
